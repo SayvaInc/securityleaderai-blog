@@ -145,6 +145,9 @@ Website: https://securityleader.ai
 Email: gurvinder@securityleader.ai
 LinkedIn: linkedin.com/in/gurvindersinghb
 
+*The views expressed here are my own and do not represent the American Psychological Association (APA).*
+*ਇੱਥੇ ਦਿੱਤੇ ਵਿਚਾਰ ਮੇਰੇ ਆਪਣੇ ਹਨ, ਅਮਰੀਕਨ ਸਾਈਕੋਲੋਜੀਕਲ ਐਸੋਸੀਏਸ਼ਨ (APA) ਦੇ ਨਹੀਂ।*
+
 **Online versions**
 - Full bilingual guide: https://securityleader.ai/blog/preparing-for-a-digital-disruption (ਪੰਜਾਬੀ: https://securityleader.ai/blog/pa-in/preparing-for-a-digital-disruption)
 - Tick-box checklist: https://securityleader.ai/blog/digital-disruption-checklist
