@@ -186,6 +186,8 @@ Canadian Centre for Cyber Security, *Preparing for a digital disruption* (ITSAP.
 
 *This post provides general security awareness education and does not constitute legal or financial advice. If you have been scammed, contact your bank and local law enforcement immediately.*
 
+*The views expressed here are my own and do not represent the American Psychological Association (APA).*
+
 ---
 
 > 🌐 **Read this guide in Panjabi (ਪੰਜਾਬੀ):** [/blog/pa-in/preparing-for-a-digital-disruption](/blog/pa-in/preparing-for-a-digital-disruption). Reviewed by Gurvinder Singh, December 16, 2026. Suggestions: **<gurvinder@securityleader.ai>**.

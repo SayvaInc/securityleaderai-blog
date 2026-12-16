@@ -103,6 +103,8 @@ Next review date / ਅਗਲੀ ਜਾਂਚ ਦੀ ਤਾਰੀਖ਼: ________
 
 Reviewed by Gurvinder Singh (English and Panjabi), December 16, 2026. Suggestions: **<gurvinder@securityleader.ai>**.
 
+*The views expressed here are my own and do not represent the American Psychological Association (APA).* / *ਇੱਥੇ ਦਿੱਤੇ ਵਿਚਾਰ ਮੇਰੇ ਆਪਣੇ ਹਨ, ਅਮਰੀਕਨ ਸਾਈਕੋਲੋਜੀਕਲ ਐਸੋਸੀਏਸ਼ਨ (APA) ਦੇ ਨਹੀਂ।*
+
 <picture><source media="(max-width: 640px)" srcset="/images/digital-disruption/footer-securityleader-mobile.svg"><img src="/images/digital-disruption/footer-securityleader-wide.svg" alt="SecurityLeader.AI • ਡਿਜੀਟਲ ਸੇਵਾ" width="1600" height="400" loading="lazy"></picture>
 
 ---

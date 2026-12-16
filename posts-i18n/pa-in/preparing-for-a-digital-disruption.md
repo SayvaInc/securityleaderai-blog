@@ -188,6 +188,10 @@ Canadian Centre for Cyber Security, *Preparing for a digital disruption* (ITSAP.
 
 *ਇਹ ਪੋਸਟ ਆਮ ਸੁਰੱਖਿਆ ਜਾਗਰੂਕਤਾ ਸਿੱਖਿਆ ਦਿੰਦੀ ਹੈ ਅਤੇ ਕਾਨੂੰਨੀ ਜਾਂ ਵਿੱਤੀ ਸਲਾਹ ਨਹੀਂ ਹੈ। ਜੇ ਤੁਸੀਂ ਠੱਗੀ ਦੇ ਸ਼ਿਕਾਰ ਹੋਏ ਹੋ, ਤੁਰੰਤ ਆਪਣੇ ਬੈਂਕ ਅਤੇ ਸਥਾਨਕ ਪੁਲਿਸ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।*
 
+*ਇੱਥੇ ਦਿੱਤੇ ਵਿਚਾਰ ਮੇਰੇ ਆਪਣੇ ਹਨ, ਅਮਰੀਕਨ ਸਾਈਕੋਲੋਜੀਕਲ ਐਸੋਸੀਏਸ਼ਨ (APA) ਦੇ ਨਹੀਂ।*
+
+*The views expressed here are my own and do not represent the American Psychological Association (APA).*
+
 ---
 
 > Reviewed by Gurvinder Singh (English and Panjabi), December 16, 2026. English: [/blog/preparing-for-a-digital-disruption](/blog/preparing-for-a-digital-disruption). Suggestions: **<gurvinder@securityleader.ai>**.
